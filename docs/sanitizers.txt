@@ -1,0 +1,10 @@
+GCC 14.2.0, C++17, -Wall -Wextra -Wpedantic.
+Чисте фінальне збирання без попереджень, код виходу 0.
+ASan/UBSan: -fsanitize=address,undefined -fno-omit-frame-pointer.
+24/24 тестів doctest і CTest пройдено, 113/113 перевірок doctest.
+Фінальні тести та inventory_demo: stderr порожній, код виходу 0.
+Навмисний nonvirtual_bad спричинив реальний new-delete-type-mismatch.
+Після virtual обидва DemoTeam знищено, звіту ASan немає.
+ASAN_OPTIONS=detect_leaks=0 потрібний через обмеження ptrace.
+Відсутність витоків LeakSanitizer тут не підтверджував.
+Повторний локальний запуск можливий з detect_leaks=1.

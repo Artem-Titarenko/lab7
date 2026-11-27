@@ -1,0 +1,4 @@
+reference: Base equipment
+reference: Base equipment
+value: Base equipment
+value: Base equipment

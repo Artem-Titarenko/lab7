@@ -1,0 +1,4 @@
+reference: Individual equipment
+reference: Team equipment
+value: Base equipment
+value: Base equipment

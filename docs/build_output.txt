@@ -1,0 +1,22 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workspace/scratch/7b6d75bb8704/build_lab07_final
+
+[ 11%] Building CXX object CMakeFiles/inventory.dir/src/inventoryitem.cpp.o
+[ 22%] Building CXX object CMakeFiles/inventory.dir/src/individualequipment.cpp.o
+[ 33%] Building CXX object CMakeFiles/inventory.dir/src/teamequipment.cpp.o
+[ 44%] Building CXX object CMakeFiles/inventory.dir/src/inventoryregistry.cpp.o
+[ 55%] Linking CXX static library libinventory.a
+[ 55%] Built target inventory
+[ 66%] Building CXX object CMakeFiles/inventory_tests.dir/tests/test_polymorphism.cpp.o
+[ 77%] Building CXX object CMakeFiles/inventory_demo.dir/src/main.cpp.o
+[ 88%] Linking CXX executable inventory_demo
+[ 88%] Built target inventory_demo
+[100%] Linking CXX executable inventory_tests
+[100%] Built target inventory_tests

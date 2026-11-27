@@ -1,0 +1,15 @@
+DemoItem dtor
+=================================================================
+==9==ERROR: AddressSanitizer: new-delete-type-mismatch on 0x503000000040 in thread T0:
+  object passed to delete has wrong type:
+  size of the allocated type:   32 bytes;
+  size of the deallocated type: 4 bytes.
+    #0 0x7f63531f0678 in operator delete(void*, unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:164
+    #1 0x5598e7078d2b in std::default_delete<DemoItem>::operator()(DemoItem*) const /usr/include/c++/14/bits/unique_ptr.h:93
+    #2 0x5598e7077b3a in std::unique_ptr<DemoItem, std::default_delete<DemoItem> >::~unique_ptr() /usr/include/c++/14/bits/unique_ptr.h:399
+    #3 0x5598e707c467 in void std::_Destroy<std::unique_ptr<DemoItem, std::default_delete<DemoItem> > >(std::unique_ptr<DemoItem, std::default_delete<DemoItem> >*) /usr/include/c++/14/bits/stl_construct.h:151
+    #4 0x5598e707b3d8 in void std::_Destroy_aux<false>::__destroy<std::unique_ptr<DemoItem, std::default_delete<DemoItem> >*>(std::unique_ptr<DemoItem, std::default_delete<DemoItem> >*, std::unique_ptr<DemoItem, std::default_delete<DemoItem> >*) /usr/include/c++/14/bits/stl_construct.h:163
+    #5 0x5598e7079ae2 in void std::_Destroy<std::unique_ptr<DemoItem, std::default_delete<DemoItem> >*>(std::unique_ptr<DemoItem, std::default_delete<DemoItem> >*, std::unique_ptr<DemoItem, std::default_delete<DemoItem> >*) /usr/include/c++/14/bits/stl_construct.h:196
+    #6 0x5598e70793c7 in void std::_Destroy<std::unique_ptr<DemoItem, std::default_delete<DemoItem> >*, std::unique_ptr<DemoItem, std::default_delete<DemoItem> > >(std::unique_ptr<DemoItem, std::default_delete<DemoItem> >*, std::unique_ptr<DemoItem, std::default_delete<DemoItem> >*, std::allocator<std::unique_ptr<DemoItem, std::default_delete<DemoItem> > >&) /usr/include/c++/14/bits/alloc_traits.h:993
+    #7 0x5598e70793c7 in std::vector<std::unique_ptr<DemoItem, std::default_delete<DemoItem> >, std::allocator<std::unique_ptr<DemoItem, std::default_delete<DemoItem> > > >::_M_erase_at_end(std::unique_ptr<DemoItem, std::default_delete<DemoItem> >*) /usr/include/c++/14/bits/stl_vector.h:1947
+    #8 0x5598e7077cd8 in std::vector<std::unique_ptr<DemoItem, std::default_delete<DemoItem> >, std::allocator<std::unique_ptr<DemoItem, std::default_delete<DemoItem> > > >::clear() /usr/include/c++/14/bits/stl_vector.h:1608

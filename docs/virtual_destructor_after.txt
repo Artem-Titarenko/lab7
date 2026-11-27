@@ -1,0 +1,4 @@
+DemoTeam dtor
+DemoItem dtor
+DemoTeam dtor
+DemoItem dtor

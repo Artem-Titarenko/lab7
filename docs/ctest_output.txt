@@ -1,0 +1,53 @@
+Test project /workspace/scratch/7b6d75bb8704/build_lab07_final
+      Start  1: polymorphism_01
+ 1/24 Test  #1: polymorphism_01 ..................   Passed    0.01 sec
+      Start  2: polymorphism_02
+ 2/24 Test  #2: polymorphism_02 ..................   Passed    0.01 sec
+      Start  3: polymorphism_03
+ 3/24 Test  #3: polymorphism_03 ..................   Passed    0.01 sec
+      Start  4: polymorphism_04
+ 4/24 Test  #4: polymorphism_04 ..................   Passed    0.01 sec
+      Start  5: polymorphism_05
+ 5/24 Test  #5: polymorphism_05 ..................   Passed    0.01 sec
+      Start  6: polymorphism_06
+ 6/24 Test  #6: polymorphism_06 ..................   Passed    0.01 sec
+      Start  7: polymorphism_07
+ 7/24 Test  #7: polymorphism_07 ..................   Passed    0.01 sec
+      Start  8: polymorphism_08
+ 8/24 Test  #8: polymorphism_08 ..................   Passed    0.01 sec
+      Start  9: polymorphism_09
+ 9/24 Test  #9: polymorphism_09 ..................   Passed    0.01 sec
+      Start 10: polymorphism_10
+10/24 Test #10: polymorphism_10 ..................   Passed    0.01 sec
+      Start 11: polymorphism_11
+11/24 Test #11: polymorphism_11 ..................   Passed    0.01 sec
+      Start 12: polymorphism_12
+12/24 Test #12: polymorphism_12 ..................   Passed    0.01 sec
+      Start 13: polymorphism_13
+13/24 Test #13: polymorphism_13 ..................   Passed    0.01 sec
+      Start 14: polymorphism_14
+14/24 Test #14: polymorphism_14 ..................   Passed    0.01 sec
+      Start 15: polymorphism_15
+15/24 Test #15: polymorphism_15 ..................   Passed    0.01 sec
+      Start 16: polymorphism_16
+16/24 Test #16: polymorphism_16 ..................   Passed    0.01 sec
+      Start 17: polymorphism_17
+17/24 Test #17: polymorphism_17 ..................   Passed    0.01 sec
+      Start 18: polymorphism_18
+18/24 Test #18: polymorphism_18 ..................   Passed    0.01 sec
+      Start 19: polymorphism_19
+19/24 Test #19: polymorphism_19 ..................   Passed    0.01 sec
+      Start 20: polymorphism_20
+20/24 Test #20: polymorphism_20 ..................   Passed    0.01 sec
+      Start 21: polymorphism_21
+21/24 Test #21: polymorphism_21 ..................   Passed    0.01 sec
+      Start 22: polymorphism_22
+22/24 Test #22: polymorphism_22 ..................   Passed    0.01 sec
+      Start 23: polymorphism_23
+23/24 Test #23: polymorphism_23 ..................   Passed    0.01 sec
+      Start 24: polymorphism_24
+24/24 Test #24: polymorphism_24 ..................   Passed    0.01 sec
+
+100% tests passed out of 24
+
+Total Test time (real) =   0.19 sec

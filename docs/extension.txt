@@ -1,0 +1,9 @@
+Третя реалізація: examples/demoequipment.h.
+Додано одну команду registry.add(make_unique<DemoEquipment>())
+в місці побудови демонстраційних даних.
+У print, totalRestorationCostCents, mostUsers та filterDescriptions
+змінено 0 рядків; вони приймають тільки спільний InventoryItem.
+У заголовку й реалізації InventoryRegistry відсутні імена конкретних
+реалізацій, dynamic_cast і typeid; це додатково перевірено текстово.
+Тест case_16 застосовує всі операції до розширеної колекції.
+Після додавання сума 19000 центів, максимум користувачів 20.

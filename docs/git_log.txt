@@ -1,0 +1,2 @@
+fa21588 Record polymorphism experiments and 24 passing tests
+681cf7c Implement sports inventory interface and covariant clones

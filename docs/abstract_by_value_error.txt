@@ -1,0 +1,19 @@
+/workspace/scratch/7b6d75bb8704/output/lab07_sports/experiments/abstract_by_value.cpp:2:32: error: cannot declare parameter ‘item’ to be of abstract type ‘InventoryItem’
+    2 | void takeByValue(InventoryItem item) { (void)item; }
+      |                  ~~~~~~~~~~~~~~^~~~
+In file included from /workspace/scratch/7b6d75bb8704/output/lab07_sports/experiments/abstract_by_value.cpp:1:
+/workspace/scratch/7b6d75bb8704/output/lab07_sports/src/inventoryitem.h:8:7: note:   because the following virtual functions are pure within ‘InventoryItem’:
+    8 | class InventoryItem {
+      |       ^~~~~~~~~~~~~
+/workspace/scratch/7b6d75bb8704/output/lab07_sports/src/inventoryitem.h:11:25: note:     ‘virtual std::string InventoryItem::describe() const’
+   11 |     virtual std::string describe() const = 0;
+      |                         ^~~~~~~~
+/workspace/scratch/7b6d75bb8704/output/lab07_sports/src/inventoryitem.h:12:26: note:     ‘virtual int64_t InventoryItem::restorationCostCents() const’
+   12 |     virtual std::int64_t restorationCostCents() const = 0;
+      |                          ^~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/7b6d75bb8704/output/lab07_sports/src/inventoryitem.h:13:17: note:     ‘virtual int InventoryItem::maxUsers() const’
+   13 |     virtual int maxUsers() const = 0;
+      |                 ^~~~~~~~
+/workspace/scratch/7b6d75bb8704/output/lab07_sports/src/inventoryitem.h:15:28: note:     ‘virtual InventoryItem* InventoryItem::clone() const’
+   15 |     virtual InventoryItem* clone() const = 0;
+      |                            ^~~~~

@@ -1,0 +1,3 @@
+/workspace/scratch/7b6d75bb8704/output/lab07_sports/experiments/bad_override.cpp:5:17: error: ‘std::string BadEquipment::describe()’ marked ‘override’, but does not override
+    5 |     std::string describe() override { return "missing const"; }
+      |                 ^~~~~~~~
